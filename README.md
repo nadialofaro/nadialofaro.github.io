@@ -1,4 +1,5 @@
-# nadialofaro.github.io
+# nadia lofaro
+## sparkle princess | tech nerd | artist
 
 
 <p> hi there :) <br>
