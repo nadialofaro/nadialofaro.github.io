@@ -12,13 +12,13 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
 
-    #storyText.gradient-text > span {
-    background-image: linear-gradient(
-      90deg,
-      #E16D82,
-      #D54869,
-      #D99B45
-    );
+    #container1.gradient-text > span {
+      background-image: linear-gradient(
+        90deg,
+        #E16D82,
+        #D54869,
+        #D99B45
+      );
     background-size: 100% 800%;
     background-position: calc(var(--i) * -1.6em) 0;
     background-clip: text;
@@ -27,12 +27,12 @@
     -webkit-text-fill-color: transparent;
   }
   #storyText.ocean-text > span {
-  background-image: linear-gradient(
-    90deg,
-    #a8e6e8,
-    #b9d7f5,
-    #d7c9f5,
-    #a8e6e8
+    background-image: linear-gradient(
+      90deg,
+      #a8e6e8,
+      #b9d7f5,
+      #d7c9f5,
+      #a8e6e8
   );
   background-size: 100% 900%;
   background-position: calc(var(--i) * -0.6em) 0;
@@ -54,10 +54,10 @@
       justify-content: center;
       align-items: center;
       background-color: black;
-      background-image: url("https://github.com/nadialofaro/File_Upload/blob/main/gifs/stars.gif?raw=true");
+      background-image: url("https://64.media.tumblr.com/8bdf7d75e3482cf4060fb0aeeb9d1ecb/tumblr_inline_n1t5kl1HRY1qfc9y0.png");
       background-size: cover;
       background-position: center;
-      background-repeat: no-repeat;
+      background-repeat: repeat;
       font-family: "Pixelify Sans", monospace, serif;
     }
     #neurospicyEnby {
@@ -115,7 +115,7 @@
   <body>
 
     <header>
-      <div class="container">
+      <div class="container1">
         <a id="a-title" href="{{ '/' | relative_url }}">
           <h1>{{ site.title | default: site.github.repository_name }}</h1>
         </a>
