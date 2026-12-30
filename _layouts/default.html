@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
@@ -6,6 +7,107 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
+    <title>nadia lofaro</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+    #storyText.gradient-text > span {
+    background-image: linear-gradient(
+      90deg,
+      #E16D82,
+      #D54869,
+      #D99B45
+    );
+    background-size: 100% 800%;
+    background-position: calc(var(--i) * -1.6em) 0;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  #storyText.ocean-text > span {
+  background-image: linear-gradient(
+    90deg,
+    #a8e6e8,
+    #b9d7f5,
+    #d7c9f5,
+    #a8e6e8
+  );
+  background-size: 100% 900%;
+  background-position: calc(var(--i) * -0.6em) 0;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+
+  </style>
+  <style>
+
+
+ body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: black;
+      background-image: url("https://github.com/nadialofaro/File_Upload/blob/main/gifs/stars.gif?raw=true");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: "Pixelify Sans", monospace, serif;
+    }
+    #neurospicyEnby {
+      width: fit-content;
+      height: fit-content;
+      max-width: 700px;
+      max-height: 800px;
+      margin: 20px;
+      padding: 14px 18px;
+      padding-top: 0.3em;
+      border-radius: 18px;
+      background: rgba(0, 0, 0, 0.4); /* the 0.8 makes the box slightly transparent */
+      color: #a6a6ed;
+      font-size: 30px;
+      line-height: 1.9;
+      text-align: right;
+      font-family: "Pixelify Sans", cursive, monospace, serif;
+      /* in these next 3 lines I am making the animation of my text happen. it will take 0.2 seconds to move from point 1 to 2, it will happen infinitely, and the animation direction will alternate between forwards and backwards*/
+      animation: move 0.2s;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      position: relative;
+    }
+/* I am making it so the lavender gradient will be the default style for each character span. The overflow is set to visible so that if my text goes beyond the box, it will still be visible.  */
+      #storyText > span {
+        display: inline-block;
+        background-image: linear-gradient(90deg, #C6B0D8, #B092C9, #6C458C, #54366D);
+        background-size: 200% 600%;
+        background-position: calc(var(--i) * -1.2em) 0;
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        overflow: visible;
+      }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 {% seo %}
   </head>
